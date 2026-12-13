@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 170" role="img" aria-label="Brasa Vieja">
+  <!-- Flame Icon -->
+  <path
+    d="M180 12
+       C180 12 214 48 214 80
+       C214 101 199 116 180 116
+       C161 116 146 101 146 80
+       C146 66 153 53 161 44
+       C160 55 166 61 169 61
+       C167 45 174 26 180 12 Z"
+    fill="#B23A25"
+  />
+  <!-- Inner Teardrop Cutout -->
+  <path
+    d="M180 68
+       C180 68 192 84 192 94
+       C192 102 186.6 108 180 108
+       C173.4 108 168 102 168 94
+       C168 84 180 68 180 68 Z"
+    fill="#F6F1EA"
+  />
+  <!-- Brand Wordmark -->
+  <text
+    x="180"
+    y="154"
+    text-anchor="middle"
+    font-family="'Inter', Arial, sans-serif"
+    font-size="28"
+    font-weight="700"
+    letter-spacing="8"
+    fill="#1E1B1A"
+  >BRASA VIEJA</text>
+</svg>

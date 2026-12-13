@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Brasa Vieja | Reservas</title>
+    <link rel="stylesheet" href="styles/style.css">
+</head>
+<body>
+    <div id="content">
+        <header>
+            <a id="logo_link" href="index.html">
+                <img class="logo" src="images/logo.png" alt="Brasa Vieja Logo">
+            </a>
+            <nav>
+                <a href="index.html">Inicio</a>
+                <a href="carne.html">La Carne</a>
+                <a href="reservas.html" class="active">Reservas</a>
+            </nav>
+        </header>
+
+        <div class="page-banner">
+            <h1>Reservas</h1>
+            <p>Organizo eventos privados de barbacoa. Cuéntame cómo es tu evento y qué te apetece probar.</p>
+        </div>
+
+        <main>
+            <section class="eventos-intro">
+                <p>Ya sea una cena íntima con amigos, una celebración familiar o un evento de empresa, preparo la parrilla en directo con los cortes y las razas que prefieras.</p>
+                <div class="eventos-fotos">
+                    <img src="images/evento-parrilla-1.jpg" alt="Evento privado de barbacoa en la parrilla">
+                    <img src="images/evento-parrilla-2.jpg" alt="Asado privado al anochecer">
+                </div>
+            </section>
+
+            <section class="reserva-form-section">
+                <div class="reserva-form-inner">
+                    <h2>Solicita una reserva</h2>
+                    <form class="reserva-form">
+                        <div class="form-field">
+                            <label for="nombre">Nombre</label>
+                            <input type="text" id="nombre" name="nombre" required placeholder="Tu nombre">
+                        </div>
+
+                        <div class="form-field">
+                            <label for="correo">Correo electrónico</label>
+                            <input type="email" id="correo" name="correo" required placeholder="tu@correo.com">
+                        </div>
+
+                        <div class="form-field">
+                            <label for="fecha">Fecha del evento</label>
+                            <input type="date" id="fecha" name="fecha" required>
+                        </div>
+
+                        <div class="form-field">
+                            <label for="invitados">Número de invitados</label>
+                            <input type="number" id="invitados" name="invitados" min="2" required placeholder="Ej. 12">
+                        </div>
+
+                        <div class="form-field full">
+                            <label for="preferencias">¿Qué te apetece probar?</label>
+                            <textarea id="preferencias" name="preferencias" rows="5" required placeholder="Cuéntame qué cortes, razas o estilo de evento tienes en mente..."></textarea>
+                        </div>
+
+                        <div class="form-submit">
+                            <button type="submit" class="book">Solicitar una reserva</button>
+                        </div>
+                    </form>
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            <p>Brasa Vieja &copy; 2026 - Vinicius Cabral</p>
+            <p><a href="index.html">Inicio</a></p>
+            <p><a href="carne.html">La Carne</a></p>
+            <p><a href="reservas.html">Reservas</a></p>
+        </footer>
+    </div>
+</body>
+</html>
