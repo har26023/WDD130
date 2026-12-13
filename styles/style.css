@@ -232,3 +232,51 @@ nav a, header a{
 .ice-body a{
     color: #1B2F47;
 }
+
+#report-link-box{
+    text-align: center;
+    margin: 25px auto;
+}
+
+#report-link-box a{
+    display: inline-block;
+    background-color: #ffffff;
+    color: #000000;
+    text-decoration: none;
+    font-family: 'Raleway', sans-serif;
+    font-weight: bold;
+    font-size: 16px;
+    border: 3px solid #000000;
+    padding: 10px 24px;
+}
+
+#report-link-box a:hover{
+    background-color: #1B2F47;
+    color: #ffffff;
+}
+
+#report{
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 30px 40px;
+    background-color: #ffffff;
+    border: 3px solid #000000;
+    line-height: 1.6;
+}
+
+#report h1{
+    text-align: center;
+    margin-top: 0;
+}
+
+#report h2{
+    margin-top: 30px;
+    color: #1B2F47;
+    border-bottom: 2px solid #1B2F47;
+    padding-bottom: 4px;
+}
+
+#report a{
+    color: #1B2F47;
+    word-break: break-all;
+}
